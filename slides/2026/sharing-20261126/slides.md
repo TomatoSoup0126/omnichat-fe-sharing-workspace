@@ -343,6 +343,8 @@ layout: center
 
 <div class="opacity-70 mt-2">攔下、驗證、重送</div>
 
+<div class="absolute bottom-10 right-14 text-xl opacity-80">→ Claude Artifact</div>
+
 ---
 layout: center
 class: text-center

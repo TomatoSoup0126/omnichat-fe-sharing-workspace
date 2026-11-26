@@ -329,6 +329,12 @@ Read ~/.config/herdr-app/AGENTS.md, then add this mod: herdr.dev/mods/<owner>/<n
 -->
 
 ---
+layout: center
+---
+
+# DEMO
+
+---
 routeAlias: verification-code
 layout: center
 ---

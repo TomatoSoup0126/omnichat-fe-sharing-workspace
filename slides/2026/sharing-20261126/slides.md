@@ -25,7 +25,7 @@ layout: center
 # 今天的內容
 
 - <Link to="part1-herdr" title="Herdr"/>
-- <Link to="step-up" title="Step-up 驗證：攔下、驗證、重送"/>
+- <Link to="step-up" title="Step-up 驗證"/>
 
 ---
 routeAlias: part1-herdr
@@ -161,16 +161,29 @@ layout: center
 # 都是 Herdr，但可以長得完全不一樣
 
 <div class="grid grid-cols-3 gap-4 mt-4">
-  <div v-for="l in [
-    { src: '/layout-code.webp', name: 'Code' },
-    { src: '/layout-call.webp', name: 'Call' },
-    { src: '/layout-pasture.webp', name: 'Pasture' },
-    { src: '/layout-lcars.webp', name: 'LCARS' },
-    { src: '/layout-departures.webp', name: 'Departures' },
-    { src: '/layout-agent-board.webp', name: 'Agent Board' },
-  ]" :key="l.name" class="text-center">
-    <img :src="l.src" :alt="l.name" class="rounded shadow" />
-    <div class="text-sm mt-1">{{ l.name }}</div>
+  <div class="text-center">
+    <img src="/layout-code.webp" alt="Code" class="rounded shadow" />
+    <div class="text-sm mt-1">Code</div>
+  </div>
+  <div class="text-center">
+    <img src="/layout-call.webp" alt="Call" class="rounded shadow" />
+    <div class="text-sm mt-1">Call</div>
+  </div>
+  <div class="text-center">
+    <img src="/layout-pasture.webp" alt="Pasture" class="rounded shadow" />
+    <div class="text-sm mt-1">Pasture</div>
+  </div>
+  <div class="text-center">
+    <img src="/layout-lcars.webp" alt="LCARS" class="rounded shadow" />
+    <div class="text-sm mt-1">LCARS</div>
+  </div>
+  <div class="text-center">
+    <img src="/layout-departures.webp" alt="Departures" class="rounded shadow" />
+    <div class="text-sm mt-1">Departures</div>
+  </div>
+  <div class="text-center">
+    <img src="/layout-agent-board.webp" alt="Agent Board" class="rounded shadow" />
+    <div class="text-sm mt-1">Agent Board</div>
   </div>
 </div>
 

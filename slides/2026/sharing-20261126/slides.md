@@ -25,8 +25,7 @@ layout: center
 # 今天的內容
 
 - <Link to="part1-herdr" title="Herdr"/>
-- <Link to="part2-layout" title="layout、mod"/>
-- <Link to="part4-mods" title="從 insights 開始"/>
+- <Link to="verification-code" title="驗證碼串接架構"/>
 
 ---
 routeAlias: part1-herdr
@@ -328,6 +327,13 @@ Read ~/.config/herdr-app/AGENTS.md, then add this mod: herdr.dev/mods/<owner>/<n
 截圖只模糊了第一行的本機檔案路徑和信裡的驗證碼，其餘照原樣
 狀態列由左到右：branch（Branch Guard，顯示從 develop 分出、領先 1）→ Prompts（Prompt Snippets）→ 6m 11/19…（Claude Clock）→ Worklog／Standup（Daily Log）
 -->
+
+---
+routeAlias: verification-code
+layout: center
+---
+
+# 驗證碼串接架構
 
 ---
 layout: center

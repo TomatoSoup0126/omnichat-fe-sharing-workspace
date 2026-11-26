@@ -25,7 +25,7 @@ layout: center
 # 今天的內容
 
 - <Link to="part1-herdr" title="Herdr"/>
-- <Link to="verification-code" title="驗證碼串接架構"/>
+- <Link to="step-up" title="Step-up 驗證：攔下、驗證、重送"/>
 
 ---
 routeAlias: part1-herdr
@@ -335,11 +335,13 @@ layout: center
 # DEMO
 
 ---
-routeAlias: verification-code
+routeAlias: step-up
 layout: center
 ---
 
-# 驗證碼串接架構
+# Step-up 驗證
+
+<div class="opacity-70 mt-2">攔下、驗證、重送</div>
 
 ---
 layout: center

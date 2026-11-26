@@ -25,7 +25,7 @@ layout: center
 # 今天的內容
 
 - <Link to="part1-herdr" title="Herdr"/>
-- <Link to="step-up" title="Step-up 驗證：攔下、驗證、重送"/>
+- <Link to="step-up" title="Step-up 驗證"/>
 
 ---
 routeAlias: part1-herdr
